@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICICI Bank - Home</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6f8;
+      color: #222;
+    }
+    .topbar {
+      background: #8b1e3f;
+      color: white;
+      padding: 12px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+    }
+    .navbar {
+      background: white;
+      padding: 18px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    }
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #8b1e3f;
+    }
+    .logo span { color: #f58220; }
+    .navlinks { display: flex; gap: 25px; }
+    .navlinks a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(120deg, #8b1e3f, #b72e55);
+      color: white;
+      padding: 65px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 330px;
+    }
+    .hero h1 { font-size: 42px; margin-bottom: 15px; }
+    .hero p { font-size: 18px; max-width: 550px; line-height: 1.6; }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #f58220;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .cards {
+      padding: 45px 7%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      padding: 28px 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,.08);
+    }
+    .card h3 { color: #8b1e3f; margin-bottom: 10px; }
+    .card p { color: #666; line-height: 1.5; }
+    .login {
+      background: white;
+      width: 420px;
+      margin: 10px auto 50px;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px rgba(0,0,0,.12);
+    }
+    .login h2 { color: #8b1e3f; margin-bottom: 20px; }
+    .login input {
+      width: 100%;
+      padding: 13px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .login button {
+      width: 100%;
+      padding: 13px;
+      margin-top: 12px;
+      border: none;
+      border-radius: 5px;
+      background: #8b1e3f;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 22px;
+    }
+    @media (max-width: 800px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .navlinks { display: none; }
+      .hero { flex-direction: column; text-align: center; }
+      .login { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div>Personal Banking</div>
+    <div>Customer Care | Find a Branch | Help</div>
+  </div>
+
+  <nav class="navbar">
+    <div class="logo">ICICI <span>BANK</span></div>
+    <div class="navlinks">
+      <a href="#">Accounts</a>
+      <a href="#">Cards</a>
+      <a href="#">Loans</a>
+      <a href="#">Investments</a>
+      <a href="#">Services</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Welcome to s3 projectttt</h1>
+      <p>Simple, secure and convenient banking solutions for your everyday financial needs.</p>
+      <a class="btn" href="#">Explore Products</a>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h3>Savings Account</h3>
+      <p>Manage your money with convenient digital banking services.</p>
+    </div>
+    <div class="card">
+      <h3>Credit Cards</h3>
+      <p>Choose a card designed around your spending and lifestyle.</p>
+    </div>
+    <div class="card">
+      <h3>Personal Loans</h3>
+      <p>Flexible financing options for your personal needs.</p>
+    </div>
+    <div class="card">
+      <h3>Internet Banking</h3>
+      <p>Access your banking services securely from anywhere.</p>
+    </div>
+  </section>
+
+  <div class="login">
+    <h2>Internet Banking Login</h2>
+    <input type="text" placeholder="User ID">
+    <input type="password" placeholder="Password">
+    <button>Login</button>
+  </div>
+
+  <footer>
+    © 2026 ICICI Bank — Demo webpage for learning HTML/CSS
+  </footer>
+
+</body>
+</html>
